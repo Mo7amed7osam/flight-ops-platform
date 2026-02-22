@@ -28,8 +28,8 @@ export const createFlight = asyncHandler(async (req: Request, res: Response) => 
 
   const code = String(aircraftCode).toUpperCase();
   const normalizedStand = String(stand).toUpperCase().trim();
-  if (!/^[A-Z0-9]{1,3}$/.test(normalizedStand)) {
-    throw new HttpError(400, "Stand must be 1 to 3 letters or numbers");
+  if (!/^[A-Z0-9]{3}$/.test(normalizedStand)) {
+    throw new HttpError(400, "Stand must be exactly 3 letters or numbers");
   }
 
   const aircraft = await AircraftModel.findOne({ code, baseLocation: "CAI", active: true });

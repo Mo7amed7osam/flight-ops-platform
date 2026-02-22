@@ -29,7 +29,7 @@ const flightSchema = new Schema<FlightDocument>(
     origin: { type: String, required: true },
     destination: { type: String, required: true },
     location: { type: String, required: true, index: true },
-    stand: { type: String, required: true, uppercase: true, trim: true, minlength: 1, maxlength: 3 },
+    stand: { type: String, required: true, uppercase: true, trim: true, minlength: 3, maxlength: 3 },
     company: { type: String, required: true, index: true },
     status: {
       type: String,
