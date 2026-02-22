@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Flight Ops",
+    "slug": "flight-ops",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "flightops",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
