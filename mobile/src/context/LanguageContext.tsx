@@ -52,7 +52,7 @@ const ARABIC_TRANSLATIONS: Record<string, string> = {
   "Select at least one scope value.": "اختر قيمة نطاق واحدة على الأقل.",
   "Please select company first.": "من فضلك اختر الشركة أولاً.",
   Stand: "الستاند",
-  "Stand must be 1 to 3 letters or numbers.": "الستاند يجب أن يكون من 1 إلى 3 أحرف أو أرقام.",
+  "Stand must be exactly 3 letters or numbers.": "الستاند يجب أن يكون 3 أحرف أو أرقام بالضبط.",
   "Unable to create account": "تعذر إنشاء الحساب",
   "Registration failed": "فشل التسجيل",
   "Already have an account? Login": "لديك حساب بالفعل؟ سجل الدخول",

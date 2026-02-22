@@ -58,8 +58,8 @@ export function FlightsScreen() {
       Alert.alert(t("Missing fields"), t("Please select company first."));
       return;
     }
-    if (!/^[A-Z0-9]{1,3}$/.test(form.stand)) {
-      Alert.alert(t("Missing fields"), t("Stand must be 1 to 3 letters or numbers."));
+    if (!/^[A-Z0-9]{3}$/.test(form.stand)) {
+      Alert.alert(t("Missing fields"), t("Stand must be exactly 3 letters or numbers."));
       return;
     }
 
